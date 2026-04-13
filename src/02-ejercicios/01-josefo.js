@@ -16,4 +16,5 @@ function surviveRoulette(n, k) {
   }
   return arr[0]
 }
+
 console.log(surviveRoulette(7, 3))
